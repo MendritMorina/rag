@@ -1,0 +1,22 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+openai = "*"
+python-dotenv = "*"
+torch = "*"
+transformers = "*"
+langchain-core = "*"
+pypdf = "*"
+langchain-text-splitters = "*"
+tiktoken = "*"
+langchain-huggingface = "*"
+langchain-chroma = "*"
+sentence-transformers = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
